@@ -5,12 +5,11 @@ Submission on 2/1/2017
 # Create Wireframes and a web application with at least 3 Pages
 # Task 1: Create Wireframes for Website Pages.
 Wireframes are created using Creately.com using the wireframes & UI mockups. The wireframes include Login page, Registration page and the Home page for the website.
-
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_LoginPage.png
 Fig 1. Wireframe for the Login Page of the Website.
- 
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_RegistrationPage.png
 Fig 2. Wireframe for Registration Page of the Website.
-
- 
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_Homepage.png
 Fig 3. Wireframe for Home Page of the Website.
 
 # Task 2: Create 3 Web Pages. 
@@ -19,15 +18,15 @@ Fig 3. Wireframe for Home Page of the Website.
 * Home Page created displaying Directions and Weather between two Cities using Google API's.
 
 Webpages are created for Login Page, Registration Page and Home Page using the Webstrom Software. For each page .html, .js and .css files are created. 
-
- 
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Login%20Page.bmp
 Fig 4. Login Page of the Website.
 
 When account doesn’t exist then clicking onto the Register button navigates to the Registration Page which takes the details of the User.
- 
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/RegistrationPage.bmp
 Fig 5. Registration Page of the Website.
+
 When the account is created in the website then for getting the directions and weather, login details are entered in Login page.
- 
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/HomePage.bmp 
 Fig 6. Home Page of the Website.
 
 The account is created in the website as shown in the below.

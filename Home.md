@@ -5,11 +5,11 @@ Submission on 2/1/2017
 # Create Wireframes and a web application with at least 3 Pages
 # Task 1: Create Wireframes for Website Pages.
 Wireframes are created using Creately.com using the wireframes & UI mockups. The wireframes include Login page, Registration page and the Home page for the website.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_LoginPage.png
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_LoginPage.png)
 Fig 1. Wireframe for the Login Page of the Website.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_RegistrationPage.png
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_RegistrationPage.png)
 Fig 2. Wireframe for Registration Page of the Website.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_Homepage.png
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_Homepage.png)
 Fig 3. Wireframe for Home Page of the Website.
 
 # Task 2: Create 3 Web Pages. 

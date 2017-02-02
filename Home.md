@@ -51,7 +51,7 @@ Now Directions and Weather are given in the screenshot provided below.
 Fig 11. Details of the cities are Displayed in the Website.
 
 # Task 3: Check the Quality of Code in JSLint
-Java Script Codes are injected into JSLint website for analysing the quality of the code. The screenshots are provided below.
+Java Script Codes are injected into JSLint website for analyzing the quality of the code. The screenshots are provided below.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/loginPageJlint1.bmp)
 Fig 12. Warnings displayed for Login Page JavaScript in JSLint.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/loginPageJlint2.bmp)
@@ -66,5 +66,5 @@ Fig 14. Code Analysis of Home Page JavaScript code in JSLint.
 
 New repository is created in the GitHub.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Respository%20for%20ASE-LAB2.bmp)
-Fig 12. New Repository for Lab Assignment 2.
+Fig 15. New Repository for Lab Assignment 2.
 

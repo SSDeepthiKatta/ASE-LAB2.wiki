@@ -38,13 +38,17 @@ The registration confirmation is shown in the screenshot.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/SuccessfulRegistration.bmp) 
 Fig 8. Confirmation Message about the Registration.
 
+The user gives the credentials in the Login Page to enter into the Home Page for getting the details in the Maps.
+https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/LoginDetails.bmp
+Fig 9. User Credentials are entered.
+
 The cities whose weather details needs to be determined are given in boxes available in the Website.
-![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/LoginDetails.bmp) 
-Fig 9. Source and Destinations states are entered.
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Directions.bmp) 
+Fig 10. Source and Destinations states are entered.
 
 Now Directions and Weather are given in the screenshot provided below.
-![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Directions.bmp)
-Fig 10. Details between the cities are Displayed in the Website.
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Weather.bmp)
+Fig 11. Details of the cities are Displayed in the Website.
 
 # Task 3: Create Repository in GitHub.
 * Source is dumped into the Source code folder.
@@ -52,6 +56,6 @@ Fig 10. Details between the cities are Displayed in the Website.
 * Detailed Report of the Assignment is given in Wiki Page.
 
 New repository is created in the GitHub.
-![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Weather.bmp) 
-Fig 11. New Repository for Lab Assignment 2.
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Respository%20for%20ASE-LAB2.bmp)
+Fig 12. New Repository for Lab Assignment 2.
 

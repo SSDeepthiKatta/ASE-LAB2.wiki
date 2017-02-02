@@ -3,19 +3,7 @@ Welcome to the ASE-LAB2 Wiki!
 Submission on 2/1/2017
 
 # Create Wireframes and a web application with at least 3 Pages
-# Task 1:
-Create Wireframes for Website Pages.
-# Task 2: 
-Create 3 Web Pages. 
-•	Registration Page to create a Account for a User.
-•	Login Page to get User Credentials.
-•	Home Page created displaying Directions and Weather between two Cities using Google API's.
-# Task 3:
-Create Repository in GitHub.
-•	Source is dumped into the Source code folder.
-•	Screenshots are given in Documentation folder.
-•	Detailed Report of the Assignment is given in Wiki Page.
-
+# Task 1: Create Wireframes for Website Pages.
 Wireframes are created using Creately.com using the wireframes & UI mockups. The wireframes include Login page, Registration page and the Home page for the website.
 
 Fig 1. Wireframe for the Login Page of the Website.
@@ -24,6 +12,11 @@ Fig 2. Wireframe for Registration Page of the Website.
 
  
 Fig 3. Wireframe for Home Page of the Website.
+
+# Task 2: Create 3 Web Pages. 
+* Registration Page to create a Account for a User.
+* Login Page to get User Credentials.
+* Home Page created displaying Directions and Weather between two Cities using Google API's.
 
 Webpages are created for Login Page, Registration Page and Home Page using the Webstrom Software. For each page .html, .js and .css files are created. 
 
@@ -55,6 +48,12 @@ Now Directions and Weather are given in the screenshot provided below.
 
  
 Fig 10. Details between the cities are Displayed in the Website.
+
+# Task 3:
+Create Repository in GitHub.
+* Source is dumped into the Source code folder.
+* Screenshots are given in Documentation folder.
+* Detailed Report of the Assignment is given in Wiki Page.
 
 New repository is created in the GitHub.
  

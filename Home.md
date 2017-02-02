@@ -56,7 +56,7 @@ Java Script Codes are injected into JSLint website for analysing the quality of 
 Fig 12. Warnings displayed for Login Page JavaScript in JSLint.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/loginPageJlint2.bmp)
 Fig 13. Function Report of the Login Page JavaScript of JSLint.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/HomePageJlint.bmp
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/HomePageJlint.bmp)
 Fig 14. Code Analysis of Home Page JavaScript code in JSLint.
 
 # Task 4: Create Repository in GitHub.

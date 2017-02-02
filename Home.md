@@ -6,6 +6,7 @@ Submission on 2/1/2017
 # Task 1: Create Wireframes for Website Pages.
 Wireframes are created using Creately.com using the wireframes & UI mockups. The wireframes include Login page, Registration page and the Home page for the website.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_LoginPage.png)
+
 Fig 1. Wireframe for the Login Page of the Website.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Wireframe_RegistrationPage.png)
 Fig 2. Wireframe for Registration Page of the Website.
@@ -18,34 +19,31 @@ Fig 3. Wireframe for Home Page of the Website.
 * Home Page created displaying Directions and Weather between two Cities using Google API's.
 
 Webpages are created for Login Page, Registration Page and Home Page using the Webstrom Software. For each page .html, .js and .css files are created. 
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Login%20Page.bmp
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Login%20Page.bmp)
 Fig 4. Login Page of the Website.
 
 When account doesn’t exist then clicking onto the Register button navigates to the Registration Page which takes the details of the User.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/RegistrationPage.bmp
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/RegistrationPage.bmp)
 Fig 5. Registration Page of the Website.
 
 When the account is created in the website then for getting the directions and weather, login details are entered in Login page.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/HomePage.bmp 
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/HomePage.bmp )
 Fig 6. Home Page of the Website.
 
 The account is created in the website as shown in the below.
-
- 
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Register.bmp) 
 Fig 7. Registration page containing the User Details.
 
 The registration confirmation is shown in the screenshot.
-
- 
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/SuccessfulRegistration.bmp) 
 Fig 8. Confirmation Message about the Registration.
 
 The cities whose weather details needs to be determined are given in boxes available in the Website.
-
- 
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/LoginDetails.bmp) 
 Fig 9. Source and Destinations states are entered.
-Now Directions and Weather are given in the screenshot provided below.
 
- 
+Now Directions and Weather are given in the screenshot provided below.
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Directions.bmp)
 Fig 10. Details between the cities are Displayed in the Website.
 
 # Task 3: Create Repository in GitHub.
@@ -54,6 +52,6 @@ Fig 10. Details between the cities are Displayed in the Website.
 * Detailed Report of the Assignment is given in Wiki Page.
 
 New repository is created in the GitHub.
- 
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Weather.bmp) 
 Fig 11. New Repository for Lab Assignment 2.
 

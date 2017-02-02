@@ -3,14 +3,14 @@ Welcome to the ASE-LAB2 Wiki!
 Submission on 2/1/2017
 
 # Create Wireframes and a web application with at least 3 Pages
-Task 1:
+# Task 1:
 Create Wireframes for Website Pages.
-Task 2: 
+# Task 2: 
 Create 3 Web Pages. 
 •	Registration Page to create a Account for a User.
 •	Login Page to get User Credentials.
 •	Home Page created displaying Directions and Weather between two Cities using Google API's.
-Task 3:
+# Task 3:
 Create Repository in GitHub.
 •	Source is dumped into the Source code folder.
 •	Screenshots are given in Documentation folder.

@@ -49,8 +49,7 @@ Now Directions and Weather are given in the screenshot provided below.
  
 Fig 10. Details between the cities are Displayed in the Website.
 
-# Task 3:
-Create Repository in GitHub.
+# Task 3: Create Repository in GitHub.
 * Source is dumped into the Source code folder.
 * Screenshots are given in Documentation folder.
 * Detailed Report of the Assignment is given in Wiki Page.

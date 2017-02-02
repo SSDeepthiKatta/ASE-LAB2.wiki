@@ -50,7 +50,16 @@ Now Directions and Weather are given in the screenshot provided below.
 ![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/Weather.bmp)
 Fig 11. Details of the cities are Displayed in the Website.
 
-# Task 3: Create Repository in GitHub.
+# Task 3: Check the Quality of Code in JSLint
+Java Script Codes are injected into JSLint website for analysing the quality of the code. The screenshots are provided below.
+
+Fig 12. Warnings displayed for Login Page JavaScript in JSLint.
+
+Fig 13. Function Report of the Login Page JavaScript of JSLint.
+
+Fig 14. Code Analysis of Home Page JavaScript code in JSLint.
+
+# Task 4: Create Repository in GitHub.
 * Source is dumped into the Source code folder.
 * Screenshots are given in Documentation folder.
 * Detailed Report of the Assignment is given in Wiki Page.

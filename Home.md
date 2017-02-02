@@ -39,7 +39,7 @@ The registration confirmation is shown in the screenshot.
 Fig 8. Confirmation Message about the Registration.
 
 The user gives the credentials in the Login Page to enter into the Home Page for getting the details in the Maps.
-https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/LoginDetails.bmp
+![](https://github.com/SSDeepthiKatta/ASE-LAB2/blob/master/Documentation/Images/LoginDetails.bmp)
 Fig 9. User Credentials are entered.
 
 The cities whose weather details needs to be determined are given in boxes available in the Website.
